@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 96%;
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 96%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 16 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 96%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 64%;
+    --accent: 0 0% 15%;
+    --accent-foreground: 0 0% 96%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 96%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 16 100% 50%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .fantasy-text {
+    font-family: 'Cinzel', serif;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted));
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground));
+}
+
+/* Animations */
+@keyframes glow {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-glow {
+  animation: glow 2s ease-in-out infinite;
+}
+
+/* Dragon species gradients */
+.gradient-ir {
+  background: linear-gradient(135deg, #ff4500 0%, #ff6b35 100%);
+}
+
+.gradient-fs {
+  background: linear-gradient(135deg, #ff6b35 0%, #ffa500 100%);
+}
+
+.gradient-bio {
+  background: linear-gradient(135deg, #00ffff 0%, #00bfff 100%);
+}
+
+.gradient-bw {
+  background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%);
+}
+
+.gradient-bs {
+  background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+}
+
+.gradient-ss {
+  background: linear-gradient(135deg, #4b0082 0%, #8b00ff 100%);
+}
+
+.gradient-asd {
+  background: linear-gradient(135deg, #32cd32 0%, #7fff00 100%);
+}
